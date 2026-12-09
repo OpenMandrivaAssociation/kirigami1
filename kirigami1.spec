@@ -11,6 +11,7 @@ URL: https://kde.org/
 License: GPL
 Group: System/Libraries
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(KF5Plasma)
 BuildRequires: cmake(Qt5Network)
 BuildRequires: cmake(Qt5Qml)
